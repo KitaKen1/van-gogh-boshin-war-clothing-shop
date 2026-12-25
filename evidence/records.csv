@@ -1,0 +1,16 @@
+record,url,date_or_scope,note
+left,https://www.vangoghmuseum.nl/en/japanese-prints/collection/n0020V1962,c. 1860,n0020V1962
+right,https://www.vangoghmuseum.nl/en/japanese-prints/collection/n0028V1962,c. 1860,n0028V1962
+pair,https://www.vangoghmuseum.nl/en/japanese-prints/collection/na0011,c. 1860,na0011
+ja,https://www.vangoghmuseum.nl/ja/japanese-prints/collection/na0011,c. 1860,生地屋
+hi,https://www.hi.u-tokyo.ac.jp/collection/digitalgallery/dc/ja/s/nishikie/item/0380-17-2--15/,（明治元年）,0380-17-2-(15) 戊辰戦争 風刺画
+oldhi,https://www.hi.u-tokyo.ac.jp/personal/yokoyama/nishikie/isin2015.htm,（明治１）,"97/11/10 printed at foot, not a capture date"
+ad1,https://kokusho.nijl.ac.jp/biblio/100388073/1?ln=ja,catalogue card,"1987-05455, ADMC-00110"
+ad2,https://kokusho.nijl.ac.jp/biblio/100388073/2?ln=ja,both sheets,"different impression, no production year inferred"
+ad3,https://kokusho.nijl.ac.jp/biblio/100388073/3?ln=ja,right,labels
+ad4,https://kokusho.nijl.ac.jp/biblio/100388073/4?ln=ja,left,fan
+e5,https://www.hanga-museum.jp/static/files/ex631-list.pdf#page=5,慶応４年(1868),"Machida, item 158, title and year only"
+o69,https://www.city.omura.nagasaki.jp/rekishi/kyoiku/shishi/omurashishi/dai4kan/documents/dai4dai1syo2.pdf#page=69,table 1-5,column 石高（表高）
+w14,https://www.pref.wakayama.lg.jp/prefg/031300/hurusatotanjobi/hurusatotanjobi_top_d/fil/150shikiten.pdf#page=14,p. 24,Kishū
+kuma,https://castle.kumamoto-guide.jp/about/,肥後54万石,Kumamoto
+jpbook,https://www.vangoghmuseum.nl/en/about/news-and-press/press-releases/japanese-prints-the-collection-of-vincent-van-gogh,2018-06-04,collection context only

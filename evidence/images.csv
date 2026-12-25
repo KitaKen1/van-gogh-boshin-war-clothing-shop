@@ -1,0 +1,10 @@
+path_or_local_input,source,credit,sha256
+images/vgm-l.jpg,"https://iiif.micr.io/kuLWi/full/680,/0/default.jpg","Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation)",af8ef595b049bca525e08edeb807ff146d12bca5f7997b4bd744a95faf43b6f3
+images/vgm-r.jpg,"https://iiif.micr.io/ggBhs/full/680,/0/default.jpg","Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation)",2a8db1f833d7e187d502909fcb890c63adfd809d5ff92306d8f8ea1984b5d451
+images/tokyo-l.jpg,https://clioimg.hi.u-tokyo.ac.jp/EXT/nishikie/12000002/00000025.jpg,東京大学史料編纂所所蔵『維新前後諷刺画 二』0380-17-2-(15),2b3315a4d18cff913a69394dfc93dd1361f556c13b5d13651908c99e93edd768
+images/tokyo-r.jpg,https://clioimg.hi.u-tokyo.ac.jp/EXT/nishikie/12000002/00000024.jpg,東京大学史料編纂所所蔵『維新前後諷刺画 二』0380-17-2-(15),5c347a6095c96bb896066d70221e04f9fe2b823cc7027bcb1469257af21a173f
+images/prices.jpg,"https://iiif.micr.io/ggBhs/3360,4790,1500,900/716,/0/default.jpg","Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation)",844f6e40c94a60976a75c26310789130fdd03bf4024749a1a7fc18ac05154f77
+images/shelf.jpg,"https://iiif.micr.io/ggBhs/555,2060,2320,870/726,/0/default.jpg","Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation)",4f6375d0fd944c492f8cd1910b65d8752e857afee24dc494afb14b2605c8a3ac
+images/fan.jpg,"https://iiif.micr.io/kuLWi/1200,3350,1400,940/710,/0/default.jpg","Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation)",e78de46ae66de9f032aed2312b0955cb6e0328bb24b032a2226db75b72f09b0e
+images/counter.jpg,"https://iiif.micr.io/ggBhs/1630,4500,1730,940/710,/0/default.jpg","Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation)",800ac8770c2668bf6b3da6181bb19bc640eccee524ae2109c257ed4083332fee
+"ad-both (external only, frame 2)","https://kokusho.nijl.ac.jp/api/iiif/100388073/v4/ADMC/ADMC-00110/ADMC-00110-00001.tif/full/1600,/0/default.jpg",アドミュージアム東京・国文学研究資料館 1987-05455,600f6489062f40a99776d0012c61e01872dd9abb50758311be44cf86dbb7ef1d
